@@ -23,4 +23,4 @@ L'installation se fait pour ton compte Windows, sans droits d'administrateur. Te
 
 ## À propos
 
-Ellipse fait partie de **[Diapre](https://diapre.app/)**, une suite d'apps de bureau faites main (sa page : <https://diapre.app/ellipse/>). Les installeurs sont construits sur le PC de l'auteur puis publiés ici sous un nom fixe : le lien « dernière version » ci-dessus pointe toujours vers la plus récente.
+Ellipse fait partie de **[Diapre](https://diapre.app/)**, une suite d'apps pour Windows (sa page : <https://diapre.app/ellipse/>). Les installeurs sont construits sur le PC de l'auteur puis publiés ici sous un nom fixe : le lien « dernière version » ci-dessus pointe toujours vers la plus récente.

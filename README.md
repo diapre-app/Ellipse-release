@@ -4,13 +4,13 @@ Ce dépôt publie les installeurs officiels d'**Ellipse**, un logiciel de montag
 
 ## Télécharger
 
-**[Dernière version](https://github.com/Delle-orga/Ellipse-release/releases/latest)**
+**[Dernière version](https://github.com/diapre-app/Ellipse-release/releases/latest)**
 
 | Système | Fichier |
 |---------|---------|
 | Windows 10 / 11 (64 bits) | installeur `Ellipse-Setup.exe` |
 
-Lien direct vers le dernier installeur : <https://github.com/Delle-orga/Ellipse-release/releases/latest/download/Ellipse-Setup.exe>
+Lien direct vers le dernier installeur : <https://github.com/diapre-app/Ellipse-release/releases/latest/download/Ellipse-Setup.exe>
 
 ## Avant d'installer
 
